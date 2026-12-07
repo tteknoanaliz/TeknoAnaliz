@@ -14,3 +14,5 @@ Donanımınızın sınırlarını zorlamak için en güncel teknikler:
 - [ARK Fps Artırma](https://teknoanaliz.com.tr/ark-survival-fps-artirma-2026/)
 - [CS2 Aim Geliştirme Haritaları](https://teknoanaliz.com.tr/cs2-aim-gelistirmek-icin-5-atolye-haritasi/)
 - [Chrome Reklam Engelleyici (AdGuard) Kurulumu](https://teknoanaliz.com.tr/chrome-reklam-engelleyici-ekleme-2026/)
+- [CS2 Hızlı Rank Atlama](https://teknoanaliz.com.tr/cs2-hizli-rank-atlama/)
+- [RDR2 Türkçe Yama](https://teknoanaliz.com.tr/cs2-hizli-rank-atlama/](https://teknoanaliz.com.tr/rdr-2-turkce-yama/)
